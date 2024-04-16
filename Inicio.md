@@ -1,6 +1,6 @@
 ## Dekra-QP Wiki 📖
 
-### QuickProd simplifica la gestión y maximiza la eficiencia en la administración de productos en diversos contextos.
+QuickProd simplifica la gestión y maximiza la eficiencia en la administración de productos en diversos contextos.
 
 Fue diseñada para ser escalable, segura y eficiente, con un servidor de configuración central, un servidor de descubrimiento para el registro de servicios y una puerta de enlace API que dirige a los diferentes servicios e implementa autentificacion con Keycloack
 
